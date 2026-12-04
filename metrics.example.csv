@@ -1,0 +1,4 @@
+MetricID,ItemName,ItemKey,JSONPath,ValueType
+101,Example: Queue Depth,"example[queue,depth]",,0
+102,Example: Success Rate,"example[requests,success_rate]","$[?(@.metric_id== '102')].metric_value.first()",0
+103,Example: Health State,"example[service,health_state]",,4
